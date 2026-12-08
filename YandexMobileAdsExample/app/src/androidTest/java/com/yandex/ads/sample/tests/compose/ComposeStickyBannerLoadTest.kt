@@ -8,6 +8,7 @@ import androidx.compose.ui.test.performClick
 import com.yandex.ads.sample.base.BaseUITest
 import com.yandex.ads.sample.compose.ComposeExamplesActivity
 import com.yandex.ads.sample.shared_steps.checkAnyBrowserOrStoreIsOpened
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 
@@ -16,6 +17,7 @@ internal class ComposeStickyBannerLoadTest : BaseUITest() {
     @get:Rule
     val composeTestRule = createAndroidComposeRule<ComposeExamplesActivity>()
 
+    @Ignore("PCODE-55718: no onImpression until the demo-banner-yandex mock fix is released")
     @Test
     fun shouldLoadComposeStickyBannerAndNavigateToBrowser() = run {
         step("Перейти на экран Compose Sticky Banner") {

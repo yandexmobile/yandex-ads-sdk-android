@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to Vungle Adapter for Yandex Mobile Ads Mediation will be documented in this file.
 
+## Version 7.7.9.1
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.0
+
 ## Version 7.7.9.0
 
 #### Updated

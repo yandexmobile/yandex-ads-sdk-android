@@ -1,6 +1,14 @@
 # Change Log
 All notable changes to AppLovin Adapter for Yandex Mobile Ads Mediation will be documented in this file.
 
+## Version 13.6.4.1
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.0
+
+#### Added
+* Native ads support in AppLovin MAX waterfall mediation.
+
 ## Version 13.6.4.0
 
 #### Updated

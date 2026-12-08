@@ -2,6 +2,21 @@
 
 All notable changes to Yandex Mobile Ads SDK will be documented in this file.
 
+## Version 8.8.0
+
+### Added
+
+* Offerwall ad format in the optional mobileads-offerwall library for Android API 23 and later.
+* Debug Panel: test ads by mediation network, ad request history, and loading production ad units.
+
+### Changed
+
+* Allow R8 to further obfuscate and optimize internal SDK fields in minified applications.
+
+### Fixed
+
+* Improvements and optimizations
+
 ## Version 8.7.1
 
 ### Fixed

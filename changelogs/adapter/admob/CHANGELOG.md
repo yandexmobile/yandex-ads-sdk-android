@@ -2,6 +2,14 @@
 
 All notable changes to Yandex Adapter for AdMob Mediation will be documented in this file.
 
+## Version 8.8.0.0
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.0
+
+#### Added
+* App Open ads in AdMob waterfall mediation.
+
 ## Version 8.7.0.0
 
 #### Updated
