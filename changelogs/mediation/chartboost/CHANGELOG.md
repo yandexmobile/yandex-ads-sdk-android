@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to ChartBoost Adapter for Yandex Mobile Ads Mediation will be documented in this file.
 
+## Version 9.14.1.1
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.0
+
 ## Version 9.14.1.0
 
 #### Updated

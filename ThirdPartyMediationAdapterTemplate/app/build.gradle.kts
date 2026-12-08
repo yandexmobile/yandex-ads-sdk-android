@@ -26,5 +26,5 @@ android {
 }
 
 dependencies {
-    implementation("com.yandex.android:mobileads:8.7.1")
+    implementation("com.yandex.android:mobileads:8.8.0")
 }

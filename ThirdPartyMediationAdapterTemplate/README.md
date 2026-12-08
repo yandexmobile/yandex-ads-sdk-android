@@ -28,7 +28,7 @@ dependencies {
 }
 ```
 
-See [also](https://yandex.ru/support2/mobile-ads/en/dev/android/quick-start#app).
+See [also](https://yandex.ru/support2/mobile-ads/en/dev/android/quick-start#app-setup).
 
 ### 3. Implement adapter
 

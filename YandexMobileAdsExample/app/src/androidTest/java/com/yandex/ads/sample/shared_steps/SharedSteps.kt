@@ -1,15 +1,18 @@
 package com.yandex.ads.sample.shared_steps
 
-import androidx.test.uiautomator.UiSelector
 import android.view.View
+import android.widget.Button
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
+import androidx.test.uiautomator.By
+import androidx.test.uiautomator.UiSelector
 import com.kaspersky.kaspresso.screens.KScreen
 import com.kaspersky.kaspresso.testcases.core.testcontext.TestContext
 import com.yandex.ads.sample.BuildConfig
 import com.yandex.ads.sample.components.OrdinalItem
 import com.yandex.ads.sample.pageobjects.HasNetworkMenu
+import java.util.regex.Pattern
 import org.junit.Assert
 
 internal fun <ContextData> TestContext<ContextData>.openSampleApp() = scenarioOf<ContextData> {
@@ -64,10 +67,20 @@ internal fun <ContextData> TestContext<ContextData>.clickCallToAction() =
                         }
                     }
                 }
-                check(clicked) { "Call to action button not found with any of tags: $tags" }
+                if (!clicked) {
+                    val creative = device.uiDevice.findObject(By.pkg(BuildConfig.APPLICATION_ID).res("adsPlace"))
+                    val button = creative?.findObject(
+                        By.clazz(Button::class.java).clickable(true).text(WEB_CTA_TEXT)
+                    )
+                    checkNotNull(button) { "Call to action button not found by native tag or inside the web creative" }
+                    button.click()
+                }
             }
         }
     }.let { scenario(it) }
+
+// The web creative has no resource-id on its CTA, so match the button label the ad sends.
+private val WEB_CTA_TEXT = Pattern.compile("Скачать|Подробнее|Установить|Download|Learn more|Install")
 
 internal fun <ContextData> TestContext<ContextData>.checkAnyBrowserIsOpened(
     description: String? = null

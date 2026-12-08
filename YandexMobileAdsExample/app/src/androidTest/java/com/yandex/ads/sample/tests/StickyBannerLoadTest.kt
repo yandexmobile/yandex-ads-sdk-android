@@ -13,6 +13,7 @@ import com.yandex.ads.sample.shared_steps.choiceNetwork
 import com.yandex.ads.sample.shared_steps.goToSection
 import com.yandex.ads.sample.shared_steps.openSampleApp
 import io.github.kakaocup.kakao.screen.Screen
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 
@@ -21,6 +22,7 @@ internal class StickyBannerLoadTest : BaseUITest() {
     @get:Rule
     val activityRule = activityScenarioRule<HomeActivity>()
 
+    @Ignore("PCODE-55718: no onImpression until the demo-banner-yandex mock fix is released")
     @Test
     fun shouldLoadStickyBannerAndNavigateToBrowser() = run {
         openSampleApp()
