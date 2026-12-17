@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to AppLovin Adapter for Yandex Mobile Ads Mediation will be documented in this file.
 
+## Version 13.6.4.2
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.1
+
 ## Version 13.6.4.1
 
 #### Updated

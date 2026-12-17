@@ -2,6 +2,24 @@
 
 All notable changes to Yandex Mobile Ads SDK will be documented in this file.
 
+## Version 8.8.1
+
+### Breaking Changes
+
+* If you use CTV SDK 1.1.0 or 1.2.0, upgrade to the standalone CTV SDK before updating Mobile Ads. Mobile Ads no longer includes the CTV implementation required by those versions.
+
+### Added
+
+* Use `CtvAds` in the CTV SDK to configure consent, age restrictions, location tracking and ad audio independently of Mobile Ads.
+* Added the androidx.browser:browser:1.8.0 dependency
+* Added `<queries>` entries to the SDK manifest for Custom Tabs services and https browsers
+* App parameters allowed for the original ad request are visible in Debug Panel history.
+
+### Fixed
+
+* Fixed access to CTV ad binding error details in release builds.
+* Ad loading retries once after refreshing an SDK configuration rejected by the server.
+
 ## Version 8.8.0
 
 ### Added

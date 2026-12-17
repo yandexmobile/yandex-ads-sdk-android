@@ -1,6 +1,14 @@
 # Change Log
 All notable changes to Pangle Adapter for Yandex Mobile Ads Mediation will be documented in this file.
 
+## Version 8.3.0.4.2
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.1
+
+#### Fixed
+* Fullscreen ads closing right after being shown in apps built with resource shrinking enabled
+
 ## Version 8.3.0.4.1
 
 #### Updated
