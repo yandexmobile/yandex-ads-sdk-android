@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to UnityAds Adapter for Yandex Mobile Ads Mediation will be documented in this file.
 
+## Version 4.20.0.4
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.1
+
 ## Version 4.20.0.3
 
 #### Updated

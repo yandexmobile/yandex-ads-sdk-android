@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to StartApp Adapter for Yandex Mobile Ads Mediation will be documented in this file.
 
+## Version 5.3.1.6
+
+#### Updated
+* Yandex Mobile Ads SDK version 8.8.1
+
 ## Version 5.3.1.5
 
 #### Updated
